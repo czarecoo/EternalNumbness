@@ -7,6 +7,8 @@ assignees: ''
 
 ---
 
+Please attach report-*-*.zip (from the game's reports folder).
+
 What happened?
 
 What were you doing just before?
